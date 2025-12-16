@@ -6,12 +6,11 @@
   <packaging>pom</packaging>
   <name>reference-project</name>
   <modules>
-    <module>Common</module>
     <module>Core</module>
   </modules>
   <properties>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-    <maven.compiler.release>17</maven.compiler.release>
+    <maven.compiler.release>25</maven.compiler.release>
   </properties>
   <dependencyManagement>
     <dependencies>
@@ -45,6 +44,17 @@
         <plugin>
           <artifactId>maven-clean-plugin</artifactId>
           <version>3.4.0</version>
+          <configuration>
+            <filesets>
+              <fileset>
+                <directory>${project.basedir}/libs</directory>
+                <includes>
+                  <include>**/*</include>
+                </includes>
+                <followSymlinks>false</followSymlinks>
+              </fileset>
+            </filesets>
+          </configuration>
         </plugin>
         <!-- default lifecycle, jar packaging: see https://maven.apache.org/ref/current/maven-core/default-bindings.html#Plugin_bindings_for_jar_packaging -->
         <plugin>
@@ -81,6 +91,45 @@
           <version>3.6.1</version>
         </plugin>
       </plugins>
-    </pluginManagement>
+    </pluginManagement>  
   </build>
+  <profiles>
+    <profile>
+      <id>child</id>
+      <activation>
+          <file>
+              <exists>src</exists>
+          </file>
+      </activation>
+      <build>
+        <plugins>
+          <plugin>
+            <groupId>org.apache.maven.plugins</groupId>
+            <artifactId>maven-dependency-plugin</artifactId>
+            <version>3.6.1</version>
+            <executions>
+              <execution>
+                <id>copy-own-jar</id>
+                <phase>install</phase>
+                <goals>
+                  <goal>copy</goal>
+                </goals>
+                <configuration>
+                  <artifactItems>
+                    <artifactItem>
+                      <groupId>${project.groupId}</groupId>
+                      <artifactId>${project.artifactId}</artifactId>
+                      <version>${project.version}</version>
+                      <outputDirectory>${project.basedir}/../libs</outputDirectory>
+                      <destFileName>${project.build.finalName}.jar</destFileName>
+                    </artifactItem>
+                  </artifactItems>
+                </configuration>
+              </execution>
+            </executions>
+          </plugin>
+        </plugins>
+      </build>
+    </profile>
+  </profiles>
 </project>
