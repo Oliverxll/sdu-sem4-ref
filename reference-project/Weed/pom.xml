@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <parent>
+    <artifactId>reference-project</artifactId>
+    <groupId>dk.sdu.se4</groupId>
+    <version>1.0-SNAPSHOT</version>
+  </parent>
+
+  <groupId>dk.sdu.se4.weed</groupId>
+  <artifactId>Weed</artifactId>
+  <version>1.0-SNAPSHOT</version>
+
+  <name>Weed</name>
+
+  <dependencies>
+    <dependency>
+      <groupId>dk.sdu.se4</groupId>
+      <artifactId>Common</artifactId>
+      <version>1.0-SNAPSHOT</version>
+    </dependency>
+    <dependency>
+      <groupId>dk.sdu.se4.common.weed</groupId>
+      <artifactId>CommonWeed</artifactId>
+      <version>1.0-SNAPSHOT</version>
+    </dependency>
+    <dependency>
+      <groupId>dk.sdu.se4.common.farmplot</groupId>
+      <artifactId>CommonFarmPlot</artifactId>
+      <version>1.0-SNAPSHOT</version>
+    </dependency>
+  </dependencies>
+</project>

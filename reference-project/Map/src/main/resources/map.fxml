@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.shape.Rectangle?>
+
+<Pane prefHeight="810" prefWidth="1440" style="-fx-background-color: #8B4513;" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1">
+    <ImageView fitHeight="810.0" fitWidth="1440.0" pickOnBounds="true">
+        <image>
+            <Image url="@map.png" />
+        </image>
+    </ImageView>
+    <HBox layoutX="491.0" layoutY="309.0" prefHeight="64.0" prefWidth="449.0" rotate="28.0">
+        <children>
+            <Rectangle fx:id="plot00" height="64" opacity="0" width="64" x="200" y="200" />
+            <Rectangle fx:id="plot01" height="64" opacity="0" width="64" x="200" y="200" />
+            <Rectangle fx:id="plot02" height="64" opacity="0" width="64" x="200" y="200" />
+            <Rectangle fx:id="plot03" height="64" opacity="0" width="64" x="200" y="200" />
+            <Rectangle fx:id="plot04" height="64" opacity="0" width="64" x="200" y="200" />
+            <Rectangle fx:id="plot05" height="64" opacity="0" width="64" x="200" y="200" />
+            <Rectangle fx:id="plot06" height="64" opacity="0" width="64" x="200" y="200" />
+            <Rectangle fx:id="plot07" height="64" opacity="0" width="64" x="200" y="200" />
+            <Rectangle fx:id="plot08" height="64" opacity="0" width="64" x="200" y="200" />
+            <Rectangle fx:id="plot09" height="64" opacity="0" width="64" x="200" y="200" />
+        </children>
+    </HBox>
+    <HBox layoutX="425.0" layoutY="348.0" prefHeight="64.0" prefWidth="449.0" rotate="28.0">
+        <children>
+            <Rectangle fx:id="plot10" height="64" opacity="0" width="64" x="200" y="200" />
+            <Rectangle fx:id="plot11" height="64" opacity="0" width="64" x="200" y="200" />
+            <Rectangle fx:id="plot12" height="64" opacity="0" width="64" x="200" y="200" />
+            <Rectangle fx:id="plot13" height="64" opacity="0" width="64" x="200" y="200" />
+            <Rectangle fx:id="plot14" height="64" opacity="0" width="64" x="200" y="200" />
+            <Rectangle fx:id="plot15" height="64" opacity="0" width="64" x="200" y="200" />
+            <Rectangle fx:id="plot16" height="64" opacity="0" width="64" x="200" y="200" />
+            <Rectangle fx:id="plot17" height="64" opacity="0" width="64" x="200" y="200" />
+            <Rectangle fx:id="plot18" height="64" opacity="0" width="64" x="200" y="200" />
+            <Rectangle fx:id="plot19" height="64" opacity="0" width="64" x="200" y="200" />
+        </children>
+    </HBox>
+    <HBox layoutX="346.0" layoutY="378.0" prefHeight="64.0" prefWidth="449.0" rotate="28.0">
+        <children>
+            <Rectangle fx:id="plot20" height="64" opacity="0" width="64" x="200" y="200" />
+            <Rectangle fx:id="plot21" height="64" opacity="0" width="64" x="200" y="200" />
+            <Rectangle fx:id="plot22" height="64" opacity="0" width="64" x="200" y="200" />
+            <Rectangle fx:id="plot23" height="64" opacity="0" width="64" x="200" y="200" />
+            <Rectangle fx:id="plot24" height="64" opacity="0" width="64" x="200" y="200" />
+            <Rectangle fx:id="plot25" height="64" opacity="0" width="64" x="200" y="200" />
+            <Rectangle fx:id="plot26" height="64" opacity="0" width="64" x="200" y="200" />
+            <Rectangle fx:id="plot27" height="64" opacity="0" width="64" x="200" y="200" />
+            <Rectangle fx:id="plot28" height="64" opacity="0" width="64" x="200" y="200" />
+            <Rectangle fx:id="plot29" height="64" opacity="0" width="64" x="200" y="200" />
+        </children>
+    </HBox>
+    <HBox layoutX="293.0" layoutY="423.0" prefHeight="64.0" prefWidth="449.0" rotate="28.0">
+        <children>
+            <Rectangle fx:id="plot30" height="64" opacity="0" width="64" x="200" y="200" />
+            <Rectangle fx:id="plot31" height="64" opacity="0" width="64" x="200" y="200" />
+            <Rectangle fx:id="plot32" height="64" opacity="0" width="64" x="200" y="200" />
+            <Rectangle fx:id="plot33" height="64" opacity="0" width="64" x="200" y="200" />
+            <Rectangle fx:id="plot34" height="64" opacity="0" width="64" x="200" y="200" />
+            <Rectangle fx:id="plot35" height="64" opacity="0" width="64" x="200" y="200" />
+            <Rectangle fx:id="plot36" height="64" opacity="0" width="64" x="200" y="200" />
+            <Rectangle fx:id="plot37" height="64" opacity="0" width="64" x="200" y="200" />
+            <Rectangle fx:id="plot38" height="64" opacity="0" width="64" x="200" y="200" />
+            <Rectangle fx:id="plot39" height="64" opacity="0" width="64" x="200" y="200" />
+        </children>
+    </HBox>
+    <HBox layoutX="213.0" layoutY="453.0" prefHeight="64.0" prefWidth="449.0" rotate="28.0">
+        <children>
+            <Rectangle fx:id="plot40" height="64" opacity="0" width="64" x="200" y="200" />
+            <Rectangle fx:id="plot41" height="64" opacity="0" width="64" x="200" y="200" />
+            <Rectangle fx:id="plot42" height="64" opacity="0" width="64" x="200" y="200" />
+            <Rectangle fx:id="plot43" height="64" opacity="0" width="64" x="200" y="200" />
+            <Rectangle fx:id="plot44" height="64" opacity="0" width="64" x="200" y="200" />
+            <Rectangle fx:id="plot45" height="64" opacity="0" width="64" x="200" y="200" />
+            <Rectangle fx:id="plot46" height="64" opacity="0" width="64" x="200" y="200" />
+            <Rectangle fx:id="plot47" height="64" opacity="0" width="64" x="200" y="200" />
+            <Rectangle fx:id="plot48" height="64" opacity="0" width="64" x="200" y="200" />
+            <Rectangle fx:id="plot49" height="64" opacity="0" width="64" x="200" y="200" />
+        </children>
+    </HBox>
+    <HBox layoutX="145.0" layoutY="487.0" prefHeight="64.0" prefWidth="449.0" rotate="28.0">
+        <children>
+            <Rectangle fx:id="plot50" height="64" opacity="0" width="64" x="200" y="200" />
+            <Rectangle fx:id="plot51" height="64" opacity="0" width="64" x="200" y="200" />
+            <Rectangle fx:id="plot52" height="64" opacity="0" width="64" x="200" y="200" />
+            <Rectangle fx:id="plot53" height="64" opacity="0" width="64" x="200" y="200" />
+            <Rectangle fx:id="plot54" height="64" opacity="0" width="64" x="200" y="200" />
+            <Rectangle fx:id="plot55" height="64" opacity="0" width="64" x="200" y="200" />
+            <Rectangle fx:id="plot56" height="64" opacity="0" width="64" x="200" y="200" />
+            <Rectangle fx:id="plot57" height="64" opacity="0" width="64" x="200" y="200" />
+            <Rectangle fx:id="plot58" height="64" opacity="0" width="64" x="200" y="200" />
+            <Rectangle fx:id="plot59" height="64" opacity="0" width="64" x="200" y="200" />
+        </children>
+    </HBox>
+</Pane>

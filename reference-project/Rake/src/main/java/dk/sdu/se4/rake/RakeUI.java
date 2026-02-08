@@ -1,0 +1,13 @@
+package dk.sdu.se4.rake;
+
+import dk.sdu.se4.common.data.GameData;
+import dk.sdu.se4.common.services.IAction;
+import dk.sdu.se4.common.tool.data.ToolUI;
+
+public class RakeUI extends ToolUI {
+    
+    public RakeUI(GameData gameData, IAction action) {
+        super(gameData, action);
+        setIcon(getImage("/icon.png", RakeUI.class));
+    }
+}

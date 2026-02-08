@@ -2,12 +2,14 @@ package dk.sdu.se4.common.services;
 
 import java.util.ServiceLoader;
 
-import static org.junit.jupiter.api.Assertions.assertDoesNotThrow;
 import static org.junit.jupiter.api.Assertions.assertFalse;
 import static org.junit.jupiter.api.Assertions.assertInstanceOf;
 import static org.junit.jupiter.api.Assertions.assertNotNull;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 import org.junit.jupiter.api.Test;
+
+import dk.sdu.se4.common.data.GameData;
+import dk.sdu.se4.common.data.World;
 
 class IPostEntityProcessingServiceTest {
 
@@ -28,17 +30,12 @@ class IPostEntityProcessingServiceTest {
     @Test
     void testProcessMethodIsCalled() {
         DummyPostEntityProcessingService service = new DummyPostEntityProcessingService();
+        GameData gameData = new GameData();
+        World world = new World();
 
         assertFalse(service.isProcessed());
-        service.process();
+        service.process(gameData, world);
         assertTrue(service.isProcessed());
-    }
-
-    @Test
-    void testDefaultProcessDoesNotThrow() {
-        IPostEntityProcessingService service = new IPostEntityProcessingService() {};
-
-        assertDoesNotThrow(() -> service.process());
     }
 
     @Test

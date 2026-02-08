@@ -2,8 +2,11 @@ package dk.sdu.se4.common.tool.data;
 
 import java.net.URL;
 
+import dk.sdu.se4.common.data.GameData;
+import dk.sdu.se4.common.services.IAction;
 import javafx.scene.image.Image;
 import javafx.scene.image.ImageView;
+import javafx.scene.input.MouseButton;
 import javafx.scene.layout.Region;
 import javafx.scene.paint.Color;
 import javafx.scene.shape.Circle;
@@ -11,8 +14,16 @@ import javafx.scene.shape.Circle;
 public class ToolUI extends Region {
     private ImageView icon;
     private Circle background;
+    private IAction action;
 
-    public ToolUI() {
+    /**
+     * Creates a ToolUI with hover and selection effects.
+     * @param gameData The game data for registering listeners
+     * @param action The action this UI represents
+     */
+    public ToolUI(GameData gameData, IAction action) {
+        this.action = action;
+        
         // Create circular background
         background = new Circle();
         background.setFill(Color.LIGHTGRAY);
@@ -32,6 +43,35 @@ public class ToolUI extends Region {
                 setPrefWidth(h);
                 setMinWidth(h);
                 setMaxWidth(h);
+            }
+        });
+
+        // Hover effect: scale up 5%
+        setOnMouseEntered(event -> {
+            setScaleX(1.05);
+            setScaleY(1.05);
+        });
+        setOnMouseExited(event -> {
+            setScaleX(1.0);
+            setScaleY(1.0);
+        });
+
+        // Click to select this tool
+        setOnMouseClicked(event -> {
+            if (event.getButton() == MouseButton.PRIMARY) {
+                gameData.setActiveAction(action);
+                System.out.println("Active action set to: " + action.getName());
+            }
+        });
+
+        // Listen for active action changes to update selection appearance
+        gameData.addActiveActionListener(newAction -> {
+            if (newAction == action) {
+                // This tool is selected - 50% transparency
+                setOpacity(0.5);
+            } else {
+                // Not selected - full opacity
+                setOpacity(1.0);
             }
         });
     }
@@ -97,15 +137,14 @@ public class ToolUI extends Region {
         background.setFill(color);
     }
 
+    protected IAction getAction() {
+        return action;
+    }
+
     protected Image getImage(String path, Class<?> clazz){
         URL imageUrl = clazz.getResource(path);
         if (imageUrl != null) {
             Image image = new Image(imageUrl.toString());
-            image.progressProperty().addListener((observable, oldValue, newValue) -> {
-                if (newValue.doubleValue() == 1.0) {
-                    System.out.println("Image loaded: " + image.getUrl());
-                }
-            });
             return image;
         }
         return null;

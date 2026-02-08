@@ -8,8 +8,19 @@
   <modules>
     <module>Common</module>
     <module>CommonTool</module>
+    <module>CommonCrop</module>
+    <module>CommonWeed</module>
+    <module>CommonFarmPlot</module>
+    <module>CommonMap</module>
+    <module>Collision</module>
     <module>Core</module>
+    <module>Rake</module>
     <module>Spade</module>
+    <module>WateringCan</module>
+    <module>Map</module>
+    <module>FarmPlot</module>
+    <module>Weed</module>
+    <module>Wheat</module>
   </modules>
   <properties>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
