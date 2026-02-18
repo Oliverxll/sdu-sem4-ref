@@ -1,10 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?><project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
   <modelVersion>4.0.0</modelVersion>
+
   <artifactId>reference-project</artifactId>
   <groupId>dk.sdu.se4</groupId>
   <version>1.0-SNAPSHOT</version>
-  <packaging>pom</packaging>
+
   <name>reference-project</name>
+
+  <packaging>pom</packaging>
+
   <modules>
     <module>Common</module>
     <module>CommonTool</module>
@@ -22,12 +26,15 @@
     <module>Weed</module>
     <module>Wheat</module>
   </modules>
+
   <properties>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     <maven.compiler.release>25</maven.compiler.release>
     <javafx.version>25.0.1</javafx.version>
     <java>java</java>
+    <main.module>Core/dk.sdu.se4.core.App</main.module>
   </properties>
+
   <dependencyManagement>
     <dependencies>
       <dependency>
@@ -59,6 +66,7 @@
       </dependency>
     </dependencies>
   </dependencyManagement>
+
   <dependencies>
     <dependency>
       <groupId>org.junit.jupiter</groupId>
@@ -72,6 +80,7 @@
       <scope>test</scope>
     </dependency>
   </dependencies>
+
   <build>
     <pluginManagement>
       <!-- lock down plugins versions to avoid using Maven defaults (may be moved to parent pom) -->
@@ -129,6 +138,7 @@
       </plugins>
     </pluginManagement>
   </build>
+
   <profiles>
     <profile>
       <id>run</id>
@@ -157,7 +167,7 @@
                 <argument>-Djava.library.path=libs</argument>
                 <argument>--module-path=mods-mvn</argument>
                 <argument>--class-path=libs/*</argument>
-                <argument>--module=Core/dk.sdu.se4.core.App</argument>
+                <argument>--module=${main.module}</argument>
               </arguments>
             </configuration>
           </plugin>
@@ -222,4 +232,5 @@
       </build>
     </profile>
   </profiles>
+
 </project>
