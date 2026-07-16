@@ -7,8 +7,6 @@
 
   <name>reference-project</name>
 
-  <packaging>pom</packaging>
-
   <modules>
     <module>Common</module>
     <module>CommonTool</module>
@@ -26,6 +24,8 @@
     <module>Weed</module>
     <module>Wheat</module>
   </modules>
+  
+  <packaging>pom</packaging>
 
   <properties>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
