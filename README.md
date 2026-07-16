@@ -51,7 +51,7 @@ my-project/
 ├── src/   <-- This one
 └── pom.xml
 ```
-7. In your root `pom.xml`, replace everything from line 11 onward with lines 30–236 from [reference-project/pom.xml](/reference-project/pom.xml).
+7. In your root `pom.xml`, replace everything from line 11 onward with lines 28–236 from [reference-project/pom.xml](/reference-project/pom.xml).
 
 
 ## To Create New Modules/Components
