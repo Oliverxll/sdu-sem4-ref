@@ -97,6 +97,6 @@ module MyModule { // The name should match what you named your module in step 2.
 
 # To run the reference project
 
-1. Set your terminals working dir to the [reference-project](reference-project) directory. If you don't know how, see this [cheatsheet](https://cheatsheetindex.com/terminal-cheat-sheet/). If that's not enough, search "Basic terminal navigation guide" in your search engine.
+1. Set your terminals working dir to the [reference-project](reference-project) directory. If you don't know how, see this [cheatsheet](https://terminalcheatsheet.com/). If that's not enough, search "Basic terminal navigation guide" in your search engine.
 2. Run `mvn clean install`
 3. Run `mvn exec:exec`
