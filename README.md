@@ -82,7 +82,7 @@ my-project/
 ```
 6. Define the `module-info.java`.
 ```java
-module Name { // The name should match what you named your module in step 2.
+module MyModule { // The name should match what you named your module in step 2.
 
 }
 ```
